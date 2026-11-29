@@ -6,6 +6,19 @@ export async function callPublish(body: {
   credentials?: Credentials;
   text?: string;
 }): Promise<PublishResult> {
+  const desktop = window.komuta;
+  if (desktop) {
+    try {
+      const data = await desktop.publish(body);
+      if (!data || typeof data.detail !== "string") {
+        return { ok: false, detail: "Uygulama yanıtı okunamadı." };
+      }
+      return data;
+    } catch {
+      return { ok: false, detail: "Paylaşım bu pencereden çıkmadı." };
+    }
+  }
+
   try {
     const response = await fetch("/api/publish", {
       method: "POST",
@@ -18,6 +31,6 @@ export async function callPublish(body: {
     }
     return data;
   } catch {
-    return { ok: false, detail: "Yerel bağlantı kurulamadı. Uygulama npm run dev ile açık olmalı." };
+    return { ok: false, detail: "Yerel bağlantı kurulamadı." };
   }
 }

@@ -4,7 +4,11 @@ Kişisel sosyal hesap paneli. İstediğin ağı eklersin; Bugün, gönderi, takv
 
 Canlı paylaşım: Bluesky, Mastodon, Telegram. Diğer ağlar takvime ve sıraya yazılır; paylaşım o ağın kendi uygulamasında kalır.
 
-Giriş bilgileri tarayıcıda durur ve yalnız bu bilgisayardaki uygulamaya gider.
+Giriş bilgileri bu bilgisayarda durur.
+
+Windows kurulumu `Komuta-Setup.exe` dosyasıdır. Çalıştır, klasörü seç, kur. Masaüstünde Komuta kısayolu çıkar. Windows 64 bit içindir.
+
+Geliştirme için:
 
 ```bash
 npm install

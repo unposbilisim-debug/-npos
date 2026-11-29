@@ -1,4 +1,7 @@
 node_modules
 dist
+electron-dist
+release/win-unpacked
+.cache
 .DS_Store
 *.log

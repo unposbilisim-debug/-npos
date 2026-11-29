@@ -59,6 +59,7 @@ function apiPlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: "./",
   plugins: [react(), apiPlugin()],
   server: {
     host: "127.0.0.1",
